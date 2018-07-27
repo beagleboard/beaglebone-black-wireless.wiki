@@ -1,25 +1,18 @@
 <pre>
 $ <b>sudo connmanctl</b>
-<span style="color:blue">Unless you updated it, as you should.</span>
-[sudo] password for debian: <b>temppwd</b> 
-<span style="color:blue">In case you have an old image with it enabled. Make sure you aren't connected over the tether.</span>
-connmanctl> <b>tether wifi off</b>
+[sudo] password for debian: <b>temppwd</b> <i color="blue">Unless you updated it, as you should.</i>
+connmanctl> <b>tether wifi off</b> <i color="blue">In case you have an old image with it enabled. Make sure you aren't connected over the tether.</i>
 Error disabling wifi tethering: Already disabled
-<span style="color:blue">Probably not needed, but to be sure.</span>
-connmanctl> <b>enable wifi</b>
+connmanctl> <b>enable wifi</b> <i color="blue">Probably not needed, but to be sure.</i>
 Error wifi: Already enabled
-<span style="color:blue">Probably not needed, but to be sure.</span>
-connmanctl> <b>scan wifi</b> 
+connmanctl> <b>scan wifi</b> <i color="blue">Probably not needed, but to be sure.</i>
 Scan completed for wifi
-<span style="color:blue">List off visible wifi networks.</span>
-connmanctl> <b>services</b>
+connmanctl> <b>services</b> <i color="blue">List off visible wifi networks.</i>
     Aloft_Guest          wifi_506583e2cd76_416c6f66745f4775657374_managed_psk
     RockIsland           wifi_506583e2cd76_526f636b49736c616e64_managed_none
-<span style="color:blue">To handle secure wifi networks.</span>
-connmanctl> <b>agent on</b> 
+connmanctl> <b>agent on</b> <i color="blue">To handle secure wifi networks.</i>
 Agent registered
-<span style="color:blue">Replace with your wifi network.</span>
-connmanctl> <b>connect <i>wifi_506583e2cd76_416c6f66745f4775657374_managed_psk</i></b>
+connmanctl> <b>connect <i>wifi_506583e2cd76_416c6f66745f4775657374_managed_psk</i></b> <i color="blue">Replace with your wifi network.</i>
 ...Provide password...
 connmanctl> <b>quit</b>
 $ 
