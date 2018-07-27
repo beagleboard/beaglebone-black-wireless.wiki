@@ -18,4 +18,6 @@ connmanctl> _quit_
 $ 
 ```
 
-Good reference https://dougreese.com/beaglebone-black-wireless-initial-setup-and-wifi-connect.html
+Good references:
+* https://dougreese.com/beaglebone-black-wireless-initial-setup-and-wifi-connect.html
+* https://gist.github.com/kylemanna/6930087
