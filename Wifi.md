@@ -13,7 +13,7 @@ connmanctl> <b>services</b>                     <i color="blue">List off visible
 connmanctl> <b>agent on</b>                     <i color="blue">To handle secure wifi networks.</i>
 Agent registered
 connmanctl> <b>connect <i>wifi_506583e2cd76_416c6f66745f4775657374_managed_psk</i></b>
-                                                <i color="blue">Replace with your wifi network.</i>
+                                         <i color="blue">Replace with your wifi network.</i>
 <i>...Provide password...</i>
 connmanctl> <b>quit</b>
 $ 
