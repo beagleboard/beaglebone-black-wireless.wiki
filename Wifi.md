@@ -22,3 +22,6 @@ $
 Good references:
 * https://dougreese.com/beaglebone-black-wireless-initial-setup-and-wifi-connect.html
 * https://gist.github.com/kylemanna/6930087
+
+Datasheet for wifi chipset:
+* http://www.ti.com/product/WL1835MOD
